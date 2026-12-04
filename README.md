@@ -1,29 +1,19 @@
-# Welcome to your Lovable project
+# Delicatensse Soares
 
-This project was built with [Lovable](https://lovable.dev).
+Site do restaurante e delicatessen Delicatensse Soares.
 
-## Build with Lovable
+## Desenvolvimento
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Requer [Bun](https://bun.sh).
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+```
+bun install
+bun run dev
 ```
 
 ## Deploy na Vercel
 
-O projeto está configurado para gerar a saída de build no formato da Vercel.
+O projeto gera a saída de build no formato da Vercel.
 
 1. Conecte o repositório na Vercel.
 2. Use as configurações detectadas automaticamente ou defina:
@@ -33,9 +23,9 @@ O projeto está configurado para gerar a saída de build no formato da Vercel.
    - **Framework Preset:** Other
 3. Faça o deploy.
 
-A pasta `.vercel/output` é gerada automaticamente pelo Nitro com o preset `vercel` e não deve ser commitada (já está no `.gitignore`).
+A pasta `.vercel/output` é gerada automaticamente pelo Nitro (preset `vercel`) e não deve ser commitada.
 
-## Built with
+## Tecnologias
 
 - TanStack Start
 - TypeScript

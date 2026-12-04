@@ -1,7 +1,7 @@
-import { Coffee, Croissant, Heart, ShoppingBag, Sparkles, Star, Clock } from "lucide-react";
+import { Heart, Sparkles, Star, Clock } from "lucide-react";
 
 export const SITE_NAME = "Delicatensse Soares";
-export const SITE_URL = "https://delicatenssesoares.lovable.app";
+export const SITE_URL = "https://delicatenssesoares.vercel.app";
 
 export function canonicalUrl(path: string) {
   const pathname = path === "/" ? "/" : `/${path.replace(/^\/+|\/+$/g, "")}/`;
@@ -73,39 +73,6 @@ export const maisPedidos = [
     tag: "Para dividir",
   },
 ];
-
-export const cardapio = [
-  {
-    titulo: "Padaria",
-    icone: Croissant,
-    itens: [
-      ["Pão de fermentação natural", "R$ 24,00"],
-      ["Croissant de manteiga", "R$ 14,00"],
-      ["Pão de queijo (6 un.)", "R$ 16,00"],
-      ["Focaccia de alecrim", "R$ 22,00"],
-    ],
-  },
-  {
-    titulo: "Cafeteria",
-    icone: Coffee,
-    itens: [
-      ["Espresso duplo", "R$ 9,00"],
-      ["Cappuccino cremoso", "R$ 15,00"],
-      ["Coado especial 250ml", "R$ 12,00"],
-      ["Chocolate quente", "R$ 17,00"],
-    ],
-  },
-  {
-    titulo: "Empório & Doces",
-    icone: ShoppingBag,
-    itens: [
-      ["Tábua de frios (individual)", "R$ 46,00"],
-      ["Bolo pudim (fatia)", "R$ 19,00"],
-      ["Torta de limão", "R$ 18,00"],
-      ["Cesta presente", "a partir de R$ 129,00"],
-    ],
-  },
-] as const;
 
 export const depoimentos = [
   {
